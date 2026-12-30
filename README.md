@@ -8,7 +8,6 @@ Therefore, it becomes important to categorize the arriving patients according to
 Proposed Solution
 
 To provide patients appropriate care according to their condition and clinical need, A patient triage and prioritization system is proposed where patients will not be processed based on arrival time but rather their medical parameters e.g., Blood Pressure, Heart rate etc. is measured and patient is provided corresponding priority (1:Critical , 2:Urgent, 3:Non-Urgent). Apart from this prioritization, if a patient with life threatening injuries or symptoms arrives, they should be treated before any other patient(priority:0).
-Note: This is hypothetical implementation based on existing triage process of Muscat Private hospital which screens the patients’ vitals after arrival and then queued according to clinical urgency and not arrival time. It also takes Life-threatening cases immediately (Muscat Private Hospital, n.d.). 
 
 Project Objectives:
 
@@ -16,12 +15,7 @@ Project Objectives:
 •	Ensure patients with life-threatening conditions are treated with the highest priority
 •	Evaluate Software Quality of the project through testing and QA techniques
 
-Tool/Technology	Purpose
 
-TestMonitor	Recording Requirements and Test Case 
-Python	Implementation of the patient triage and prioritization algorithm.
-NotebookLM (tentative)	Creation of a mind map for software testing strategies.
-GitHub	Expert code review and defect tracking.
 
 1 (a) Business Requirements:
 
