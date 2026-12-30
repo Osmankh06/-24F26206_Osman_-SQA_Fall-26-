@@ -34,7 +34,7 @@ According to previously discussed problem statement and proposed solution, 2 bus
 
 Patient queue should me managed according to health parameters and clinical urgency 
 
-3.	Life Threatening Patient Prioritization
+2.	Life Threatening Patient Prioritization
 
 Patient with life threatening conditions must be processed first
 
