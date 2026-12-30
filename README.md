@@ -1,7 +1,4 @@
-Background
 
-Muscat Private Hospital is a private medical facility located in Bawshar area in Muscat, Oman. It has been providing healthcare facilities to patients in Oman for over 25 years (Muscat Private Hospital, n.d.).
-Its emergency department is available 24/7 including all holidays for any urgent cases that cannot be handled by routine appointments and also provides ambulance services if necessary (Muscat Private Hospital, n.d.).
 
 Problem Statement:
 
